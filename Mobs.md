@@ -1,5 +1,3 @@
-# Mobs
-
 29 new mobs, each with its own model (Blockbench sources in `docs/art/models/`). Zombies dig, spiders' eyes glow in the
 dark, and deeper levels spawn harder monsters. On a blood moon, frenzied undead, Ghouls and Revenants roam the surface.
 

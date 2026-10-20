@@ -1,5 +1,3 @@
-# Configuration
-
 Open **Mods → Hardscrabble → Config** for the in-game editor, or edit the files.
 
 <table>

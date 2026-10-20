@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Install
 
 Requirements: **Minecraft Java 26.3**, **NeoForge 26.3.0.88**, **Java 25**.

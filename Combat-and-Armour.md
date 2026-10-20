@@ -1,5 +1,3 @@
-# Combat & armour
-
 Weapons have their own damage and speed; armour protection drops as it wears. Nine plate armour sets and eight chainmail
 sets, bows with 10 arrow tips, and silver deals extra damage to undead.
 

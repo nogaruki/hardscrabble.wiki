@@ -1,5 +1,3 @@
-# World
-
 ## The Underworld
 
 A cavern dimension under the Overworld bedrock, in grey fog that thickens over a 32-day cycle. A portal built on

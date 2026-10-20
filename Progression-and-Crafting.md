@@ -1,5 +1,3 @@
-# Progression & crafting
-
 Flint → copper → silver / gold → iron → ancient metal → mithril → adamantium. Logs cannot be broken by hand; gravel gives
 flint shards for your first hatchet, knife, axe and shovel. Wooden (except the shovel), stone and diamond tools are removed.
 

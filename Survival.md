@@ -1,5 +1,3 @@
-# Survival
-
 You start with 3 hearts; maximum health grows with your level up to 10 hearts. The XP curve is MITE's, levels can go
 negative, and the food bar is capped by level. Hunger tracks satiety and nutrition, protein and phytonutrients, insulin
 and humidity; natural regeneration is slow. Sleep never speeds up time on a dedicated server.
